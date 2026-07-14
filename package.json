@@ -1,0 +1,13 @@
+{
+  "name": "decentralized-oracle-feed",
+  "version": "1.0.0",
+  "description": "Multi-signature cryptographic decentralized data oracle network implementation",
+  "main": "index.js",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.2"
+  }
+}
